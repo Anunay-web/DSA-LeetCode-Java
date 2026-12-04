@@ -136,6 +136,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2206-divide-array-into-equal-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -242,6 +243,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2206-divide-array-into-equal-pairs) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
