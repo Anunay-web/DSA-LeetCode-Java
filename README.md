@@ -122,6 +122,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0138-copy-list-with-random-pointer) |
 | [0146-lru-cache](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0146-lru-cache) |
@@ -149,6 +150,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0020-valid-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0032-longest-valid-parentheses) |
+| [0076-minimum-window-substring](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0076-minimum-window-substring) |
 | [0132-palindrome-partitioning-ii](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0132-palindrome-partitioning-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0451-sort-characters-by-frequency) |
@@ -170,6 +172,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
