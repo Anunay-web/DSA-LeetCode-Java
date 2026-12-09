@@ -257,6 +257,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -561,6 +562,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search Tree
 |  |
@@ -689,4 +691,5 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 |  |
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0907-sum-of-subarray-minimums) |
+| [2104-sum-of-subarray-ranges](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
