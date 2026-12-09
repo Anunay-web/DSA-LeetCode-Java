@@ -234,6 +234,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0860-lemonade-change](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0904-fruit-into-baskets) |
+| [0907-sum-of-subarray-minimums](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0992-subarrays-with-k-different-integers) |
@@ -527,6 +528,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0435-non-overlapping-intervals](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0435-non-overlapping-intervals) |
 | [0678-valid-parenthesis-string](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0907-sum-of-subarray-minimums](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0907-sum-of-subarray-minimums) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Shortest Path
 |  |
@@ -554,6 +556,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0678-valid-parenthesis-string](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0856-score-of-parentheses) |
 | [0897-increasing-order-search-tree](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0897-increasing-order-search-tree) |
+| [0907-sum-of-subarray-minimums](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0907-sum-of-subarray-minimums) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -682,4 +685,8 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0239-sliding-window-maximum) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0907-sum-of-subarray-minimums) |
 <!---LeetCode Topics End-->
