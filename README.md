@@ -278,6 +278,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3875-construct-uniform-parity-array-i) |
@@ -349,6 +350,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3870-count-commas-in-range](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3870-count-commas-in-range) |
@@ -435,6 +437,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -464,6 +467,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Graph Theory
 |  |
 | ------- |
