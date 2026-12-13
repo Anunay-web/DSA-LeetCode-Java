@@ -128,6 +128,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0146-lru-cache](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0229-majority-element-ii) |
+| [0383-ransom-note](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0560-subarray-sum-equals-k) |
@@ -158,6 +159,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0032-longest-valid-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0076-minimum-window-substring) |
 | [0132-palindrome-partitioning-ii](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0132-palindrome-partitioning-ii) |
+| [0383-ransom-note](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0383-ransom-note) |
 | [0402-remove-k-digits](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0451-sort-characters-by-frequency) |
@@ -408,6 +410,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0229-majority-element-ii) |
+| [0383-ransom-note](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0992-subarrays-with-k-different-integers) |
 | [1267-count-servers-that-communicate](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1267-count-servers-that-communicate) |
