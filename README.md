@@ -158,6 +158,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0032-longest-valid-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0076-minimum-window-substring) |
 | [0132-palindrome-partitioning-ii](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0132-palindrome-partitioning-ii) |
+| [0402-remove-k-digits](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
@@ -456,6 +457,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0055-jump-game) |
+| [0402-remove-k-digits](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0455-assign-cookies) |
@@ -559,6 +561,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | ------- |
 | [0020-valid-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0032-longest-valid-parentheses) |
+| [0402-remove-k-digits](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0856-score-of-parentheses) |
 | [0897-increasing-order-search-tree](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0897-increasing-order-search-tree) |
@@ -695,6 +698,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0907-sum-of-subarray-minimums](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
