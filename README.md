@@ -147,6 +147,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 ## String
@@ -179,6 +180,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [2409-count-days-spent-together](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -422,6 +424,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2206-divide-array-into-equal-pairs) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Union-Find
 |  |
 | ------- |
@@ -445,6 +448,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
@@ -475,6 +479,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
