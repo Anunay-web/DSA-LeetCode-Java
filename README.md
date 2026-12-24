@@ -344,6 +344,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0002-add-two-numbers](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0836-rectangle-overlap) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1248-count-number-of-nice-subarrays) |
@@ -715,4 +716,8 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0402-remove-k-digits](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0907-sum-of-subarray-minimums](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
