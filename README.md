@@ -495,6 +495,7 @@ Problems are sourced from **LeetCode** and solved as part of continuous learning
 | [0210-course-schedule-ii](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1791-find-center-of-star-graph](https://github.com/Anunay-web/DSA-LeetCode-Java/tree/master/1791-find-center-of-star-graph) |
 ## Graph Coloring
 |  |
 | ------- |
